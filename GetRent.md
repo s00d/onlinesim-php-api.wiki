@@ -5,6 +5,12 @@ $data = (new OnlineSimApi(getenv('APIKEY')))->rent()->method();
 
 Get new rent number
 
+| Params        | Default       | Description    |
+| ------------- |:-------------:| :-------------:|
+| $country      | 7             | country |
+| $days         | 1             | count rent days |
+| $extension   | false.         | auto extension |
+
 ***
 
 ## state
