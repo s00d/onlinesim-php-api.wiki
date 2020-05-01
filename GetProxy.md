@@ -5,12 +5,6 @@ $data = (new OnlineSimApi(getenv('APIKEY')))->proxy()->method();
 
 Get new proxy
 
-| Params        | Default       | Description    |
-| ------------- |:-------------:| :-------------:|
-| $country      | 7             | country |
-| $days         | 1             | count rent days |
-| $extension   | false.         | auto extension |
-
 ***
 
 ## state
