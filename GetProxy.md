@@ -39,7 +39,7 @@ Get selected proxy
 
 | Params | Default | Description |
 |:-------------:|:-------------:| :-------------:|
-| $tzid   | no            | oreration tzid |
+| $tzid   | no            | operation tzid |
 
 ***
 
@@ -49,7 +49,7 @@ Change proxy ip
 
 | Params | Default | Description |
 |:-------------:|:-------------:| :-------------:|
-| $tzid   | no            | oreration tzid |
+| $tzid   | no            | operation tzid |
 
 ***
 
@@ -59,7 +59,7 @@ Change proxy type
 
 | Params | Default | Description |
 |:-------------:|:-------------:| :-------------:|
-| $tzid   | no            | oreration tzid |
+| $tzid   | no            | operation tzid |
 
 ***
 
