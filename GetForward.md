@@ -3,7 +3,10 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetForward.png "Workflow Diagram")
 
 # Methods
+
+```php
 $data = (new OnlineSimApi(getenv('APIKEY')))->forward()->method();
+```
 
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getcallnumberlist)] [[docs en](https://onlinesim.ru/docs/api/en#getcallnumberlist)]
 
