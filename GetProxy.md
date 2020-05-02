@@ -19,7 +19,7 @@ Get proxy list
 
 ## stateOne
 
-Get selected prxoy
+Get selected proxy
 
 ***
 
