@@ -5,7 +5,7 @@
 # Methods
 $data = (new OnlineSimApi(getenv('APIKEY')))->proxy()->method();
 
-## get
+## get [[docs ru](https://onlinesim.ru/docs/api/ru#getproxy)] [[docs en](https://onlinesim.ru/docs/api/en#getproxy)]
 
 Get new proxy
 
@@ -23,7 +23,7 @@ Get new proxy
 
 ***
 
-## state
+## state [[docs ru](https://onlinesim.ru/docs/api/ru#getstate35)] [[docs en](https://onlinesim.ru/docs/api/en#getstate35)]
 
 Get proxy list
 
@@ -33,7 +33,7 @@ Get proxy list
 
 ***
 
-## stateOne
+## stateOne [[docs ru](https://onlinesim.ru/docs/api/ru#getstate35)] [[docs en](https://onlinesim.ru/docs/api/en#getstate35)]
 
 Get selected proxy
 
@@ -43,7 +43,7 @@ Get selected proxy
 
 ***
 
-## changeIp
+## changeIp [[docs ru](https://onlinesim.ru/docs/api/ru#changeip)] [[docs en](https://onlinesim.ru/docs/api/en#changeip)]
 
 Change proxy ip
 
@@ -53,7 +53,7 @@ Change proxy ip
 
 ***
 
-## changeType
+## changeType [[docs ru](https://onlinesim.ru/docs/api/ru#changetype)] [[docs en](https://onlinesim.ru/docs/api/en#changetype)]
 
 Change proxy type
 
@@ -63,7 +63,7 @@ Change proxy type
 
 ***
 
-## setComment
+## setComment [[docs ru](https://onlinesim.ru/docs/api/ru#setcomment)] [[docs en](https://onlinesim.ru/docs/api/en#setcomment)]
 
 Add comment to proxy
 
