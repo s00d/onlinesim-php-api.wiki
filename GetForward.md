@@ -68,7 +68,7 @@ Get selected number for forward
 
 ***
 
-## next [[docs ru](https://onlinesim.ru/docs/api/ru#setoperationrevise18)] [[docs en](https://onlinesim.ru/docs/api/en#getstate17setoperationrevise18]
+## next [[docs ru](https://onlinesim.ru/docs/api/ru#setoperationrevise18)] [[docs en](https://onlinesim.ru/docs/api/en#getstate17setoperationrevise18)]
 
 select next message
 
@@ -80,7 +80,7 @@ Close selected number for service
 
 ***
 
-## close [[docs ru](https://onlinesim.ru/docs/api/ru#setoperationok19)] [[docs en](https://onlinesim.ru/docs/api/en#setoperationok19]
+## close [[docs ru](https://onlinesim.ru/docs/api/ru#setoperationok19)] [[docs en](https://onlinesim.ru/docs/api/en#setoperationok19)]
 
 closes the operation, after closing forwarding will be enabled
 
@@ -92,7 +92,7 @@ Close selected number for service
 
 ***
 
-## setEnable [[docs ru](https://onlinesim.ru/docs/api/ru#setforwardstatusenable)] [[docs en](https://onlinesim.ru/docs/api/en#setforwardstatusenable]
+## setEnable [[docs ru](https://onlinesim.ru/docs/api/ru#setforwardstatusenable)] [[docs en](https://onlinesim.ru/docs/api/en#setforwardstatusenable)]
 
 Enable selected number for forward
 
@@ -104,7 +104,7 @@ Close selected number for service
 
 ***
 
-## forwardingList [[docs ru](https://onlinesim.ru/docs/api/ru#forwardinglist)] [[docs en](https://onlinesim.ru/docs/api/en#forwardinglist]
+## forwardingList [[docs ru](https://onlinesim.ru/docs/api/ru#forwardinglist)] [[docs en](https://onlinesim.ru/docs/api/en#forwardinglist)]
 
 List active number for forward
 
@@ -116,7 +116,7 @@ Close selected number for service
 | $page | 1 | page number |
 | $orderby | ASC | ASC or DESC |
 
-## save [[docs ru](https://onlinesim.ru/docs/api/ru#forwardingsave)] [[docs en](https://onlinesim.ru/docs/api/en#forwardingsave]
+## save [[docs ru](https://onlinesim.ru/docs/api/ru#forwardingsave)] [[docs en](https://onlinesim.ru/docs/api/en#forwardingsave)]
 
 Update selected number for forward
 
@@ -126,7 +126,7 @@ Update selected number for forward
 | $auto| true | page number |
 | $forward_number| no | array with numbers for forward |
 
-## remove [[docs ru](https://onlinesim.ru/docs/api/ru#forwardingremove)] [[docs en](https://onlinesim.ru/docs/api/en#forwardingremove]
+## remove [[docs ru](https://onlinesim.ru/docs/api/ru#forwardingremove)] [[docs en](https://onlinesim.ru/docs/api/en#forwardingremove)]
 
 Close selected number for forward
 
@@ -134,7 +134,7 @@ Close selected number for forward
 |:--------:|:-------:| :----------:|
 | $tzid | no | operation id |
 
-## callList [[docs ru](https://onlinesim.ru/docs/api/ru#getcallnumberlist)] [[docs en](https://onlinesim.ru/docs/api/en#getcallnumberlist]
+## callList [[docs ru](https://onlinesim.ru/docs/api/ru#getcallnumberlist)] [[docs en](https://onlinesim.ru/docs/api/en#getcallnumberlist)]
 
 History selected number for forward
 
