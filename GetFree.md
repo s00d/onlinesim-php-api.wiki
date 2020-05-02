@@ -5,13 +5,13 @@
 # Methods
 $data = (new OnlineSimApi(getenv('APIKEY')))->free()->method();
 
-## countries
+## countries [[docs ru](https://onlinesim.ru/docs/api/ru#getfreecountrylist)] [[docs en](https://onlinesim.ru/docs/api/en#getfreecountrylist)]
 
 Get country list
 
 ***
 
-## numbers
+## numbers [[docs ru](https://onlinesim.ru/docs/api/ru#getfreephonelist)] [[docs en](https://onlinesim.ru/docs/api/en#getfreephonelist)]
 
 Get numbers list
 
@@ -21,7 +21,7 @@ Get numbers list
 
 ***
 
-## messages
+## messages [[docs ru](https://onlinesim.ru/docs/api/ru#getfreephonelist)] [[docs en](https://onlinesim.ru/docs/api/en#getfreephonelist)]
 
 Get messages
 
