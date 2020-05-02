@@ -21,11 +21,24 @@ Get new number for service
 
 Get service price
 
+| Params.  | Default | Description |
+|:--------:|:-------:| :----------:|
+| $country | 7  | country |
+| $service | no | https://onlinesim.ru/docs/api/ru#getnum |
+
+
 ***
 
 ## state
 
 Get list number for service
+
+| Params.  | Default | Description |
+|:--------:|:-------:| :----------:|
+| $message_to_code | 1 | 1 - show code, 0 - show full message |
+| $orderby | ASC | ASC or DESC |
+| $msg_list | true | true - show all message, false show one message< need next method |
+| $clean | true | if use msg_list===0 - false - display messages in a circle |
 
 ***
 
@@ -33,17 +46,32 @@ Get list number for service
 
 Get selected number for service
 
+| Params.  | Default | Description |
+|:--------:|:-------:| :----------:|
+| $message_to_code | 1 | 1 - show code, 0 - show full message |
+| $orderby | ASC | ASC or DESC |
+| $msg_list | true | true - show all message, false show one message< need next method |
+| $clean | true | if use msg_list===0 - false - display messages in a circle |
+
 ***
 
 ## next
 
 select next message
 
+| Params.  | Default | Description |
+|:--------:|:-------:| :----------:|
+| $tzid | no | operation id |
+
 ***
 
 ## close
 
 Close selected number for service
+
+| Params.  | Default | Description |
+|:--------:|:-------:| :----------:|
+| $tzid | no | operation id |
 
 ***
 
