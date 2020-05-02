@@ -26,7 +26,6 @@ var_dump($res);
 $res = $getter->close($res->tzid)->toArray();
 ```
 
-
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getrentnum)] [[docs en](https://onlinesim.ru/docs/api/en#getrentnum)]
 
 Get new rent number
