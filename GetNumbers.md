@@ -9,7 +9,7 @@ $data = (new OnlineSimApi(getenv('APIKEY')))->numbers()->method();
 
 Get new number for service
 
-| Params.  | Default | Description |
+| Params   | Default | Description |
 |:--------:|:-------:| :----------:|
 | $service | no | https://onlinesim.ru/docs/api/ru#getnum |
 | $country | 7  | country |
@@ -21,7 +21,7 @@ Get new number for service
 
 Get service price
 
-| Params.  | Default | Description |
+| Params   | Default | Description |
 |:--------:|:-------:| :----------:|
 | $country | 7  | country |
 | $service | no | https://onlinesim.ru/docs/api/ru#getnum |
@@ -33,7 +33,7 @@ Get service price
 
 Get list number for service
 
-| Params.  | Default | Description |
+| Params   | Default | Description |
 |:--------:|:-------:| :----------:|
 | $message_to_code | 1 | 1 - show code, 0 - show full message |
 | $orderby | ASC | ASC or DESC |
@@ -46,7 +46,7 @@ Get list number for service
 
 Get selected number for service
 
-| Params.  | Default | Description |
+| Params   | Default | Description |
 |:--------:|:-------:| :----------:|
 | $message_to_code | 1 | 1 - show code, 0 - show full message |
 | $orderby | ASC | ASC or DESC |
@@ -59,7 +59,7 @@ Get selected number for service
 
 select next message
 
-| Params.  | Default | Description |
+| Params   | Default | Description |
 |:--------:|:-------:| :----------:|
 | $tzid | no | operation id |
 
@@ -69,7 +69,7 @@ select next message
 
 Close selected number for service
 
-| Params.  | Default | Description |
+| Params   | Default | Description |
 |:--------:|:-------:| :----------:|
 | $tzid | no | operation id |
 
