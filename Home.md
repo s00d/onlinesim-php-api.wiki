@@ -1,3 +1,5 @@
+# Documentation
+
 Welcome to the onlinesim-api wiki!
 
 ## Installation
