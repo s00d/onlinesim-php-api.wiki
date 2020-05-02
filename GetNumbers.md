@@ -3,7 +3,10 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetNumber.png "Workflow Diagram")
 
 # Methods
+
+```php
 $data = (new OnlineSimApi(getenv('APIKEY')))->numbers()->method();
+```
 
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getnum)] [[docs en](https://onlinesim.ru/docs/api/en#getnum)]
 
