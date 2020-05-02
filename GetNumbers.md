@@ -5,7 +5,7 @@
 # Methods
 $data = (new OnlineSimApi(getenv('APIKEY')))->numbers()->method();
 
-## get
+## get [[docs ru](https://onlinesim.ru/docs/api/ru#getnum)] [[docs en](https://onlinesim.ru/docs/api/en#getnum)]
 
 Get new number for service
 
@@ -17,7 +17,7 @@ Get new number for service
 
 ***
 
-## price
+## price [[docs ru](https://onlinesim.ru/docs/api/ru#getprice)] [[docs en](https://onlinesim.ru/docs/api/en#getprice)]
 
 Get service price
 
@@ -29,7 +29,7 @@ Get service price
 
 ***
 
-## state
+## state [[docs ru](https://onlinesim.ru/docs/api/ru#getstate)] [[docs en](https://onlinesim.ru/docs/api/en#getstate)]
 
 Get list number for service
 
@@ -42,7 +42,7 @@ Get list number for service
 
 ***
 
-## stateOne
+## stateOne [[docs ru](https://onlinesim.ru/docs/api/ru#getstate)] [[docs en](https://onlinesim.ru/docs/api/en#getstate)]
 
 Get selected number for service
 
@@ -55,7 +55,7 @@ Get selected number for service
 
 ***
 
-## next
+## next [[docs ru](https://onlinesim.ru/docs/api/ru#setoperationrevise)] [[docs en](https://onlinesim.ru/docs/api/en#setoperationrevise)]
 
 select next message
 
@@ -65,7 +65,7 @@ select next message
 
 ***
 
-## close
+## close [[docs ru](https://onlinesim.ru/docs/api/ru#setoperationok)] [[docs en](https://onlinesim.ru/docs/api/en#setoperationok)]
 
 Close selected number for service
 
@@ -75,6 +75,6 @@ Close selected number for service
 
 ***
 
-## tariffs
+## tariffs [[docs ru](https://onlinesim.ru/docs/api/ru#getnumbersstats)] [[docs en](https://onlinesim.ru/docs/api/en#getnumbersstats)]
 
 List tariffs for number for service
