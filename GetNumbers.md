@@ -10,6 +10,27 @@
 $data = (new OnlineSimApi(getenv('APIKEY')))->numbers()->method();
 ```
 
+# Example
+
+```php
+$request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$getter = $request->numbers();
+var_dump($getter->tariffs()->toArray());
+$res = $getter->get('3223');
+var_dump($res);
+$res = $getter->state()->toArray();
+// or
+$res = $getter->stateOne($res->tzid)->toArray();
+
+// next message
+$getter->next($res->tzid)->toArray();
+...
+$res = $getter->state()->toArray();
+var_dump($res);
+...
+$res = $getter->close($res->tzid)->toArray();
+```
+
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getnum)] [[docs en](https://onlinesim.ru/docs/api/en#getnum)]
 
 Get new number for service
