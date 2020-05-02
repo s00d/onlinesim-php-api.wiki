@@ -5,7 +5,7 @@
 # Methods
 $data = (new OnlineSimApi(getenv('APIKEY')))->forward()->method();
 
-## get
+## get [(docs)[https://onlinesim.ru/docs/api/ru#getforward]]
 
 Get new number for forward
 
@@ -18,7 +18,7 @@ Get new number for forward
 
 ***
 
-## state
+## state [(docs)[https://onlinesim.ru/docs/api/ru#getstate17]]
 
 Get list number for forward
 
@@ -31,7 +31,7 @@ Get list number for forward
 
 ***
 
-## stateOne
+## stateOne [(docs)[https://onlinesim.ru/docs/api/ru#getstate17]]
 
 Get selected number for forward
 
@@ -44,7 +44,7 @@ Get selected number for forward
 
 ***
 
-## next
+## next [(docs)[https://onlinesim.ru/docs/api/ru#setoperationrevise18]]
 
 select next message
 
@@ -56,7 +56,7 @@ Close selected number for service
 
 ***
 
-## close
+## close [(docs)[https://onlinesim.ru/docs/api/ru#setoperationok19]]
 
 closes the operation, after closing forwarding will be enabled
 
@@ -68,7 +68,7 @@ Close selected number for service
 
 ***
 
-## setEnable
+## setEnable [(docs)[https://onlinesim.ru/docs/api/ru#setforwardstatusenable]]
 
 Enable selected number for forward
 
@@ -80,7 +80,7 @@ Close selected number for service
 
 ***
 
-## forwardingList
+## forwardingList [(docs)[https://onlinesim.ru/docs/api/ru#forwardinglist]]
 
 List active number for forward
 
@@ -92,7 +92,7 @@ Close selected number for service
 | $page | 1 | page number |
 | $orderby | ASC | ASC or DESC |
 
-## save
+## save [(docs)[https://onlinesim.ru/docs/api/ru#forwardingsave]]
 
 Update selected number for forward
 
@@ -102,7 +102,7 @@ Update selected number for forward
 | $auto| true | page number |
 | $forward_number| no | array with numbers for forward |
 
-## remove
+## remove [(docs)[https://onlinesim.ru/docs/api/ru#forwardingremove]]
 
 Close selected number for forward
 
@@ -110,7 +110,7 @@ Close selected number for forward
 |:--------:|:-------:| :----------:|
 | $tzid | no | operation id |
 
-## callList
+## callList [(docs)[https://onlinesim.ru/docs/api/ru#getcallnumberlist]]
 
 History selected number for forward
 
