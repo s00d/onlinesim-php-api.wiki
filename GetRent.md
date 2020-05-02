@@ -3,7 +3,10 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetRent.png "Workflow Diagram")
 
 # Methods
+
+```php
 $data = (new OnlineSimApi(getenv('APIKEY')))->rent()->method();
+```
 
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getrentnum)] [[docs en](https://onlinesim.ru/docs/api/en#getrentnum)]
 
