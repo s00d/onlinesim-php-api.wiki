@@ -10,6 +10,25 @@
 $data = (new OnlineSimApi(getenv('APIKEY')))->forward()->method();
 ```
 
+# Example
+
+```php
+$request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$getter = $request->forward([9111111111]);
+$res = $getter->get(); // get new number
+var_dump($res);
+$res = $getter->state();
+// or 
+$res = $getter->stateOne($res->tzid)->toArray();
+var_dump($res);
+...
+$res = $getter->forwardingList()->first();
+...
+$res = $getter->callList($res->tzid)->toArray();
+...
+$res = $getter->close($res->tzid)->toArray();
+```
+
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getcallnumberlist)] [[docs en](https://onlinesim.ru/docs/api/en#getcallnumberlist)]
 
 Get new number for forward
