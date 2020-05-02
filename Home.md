@@ -1,5 +1,12 @@
 Welcome to the onlinesim-api wiki!
 
+## Installation
+
+Require this package in your `composer.json` or install it by running:
+```
+composer require s00d/onlinesim-api
+```
+
 ## Basic Usage
 
 ```php
@@ -8,6 +15,13 @@ use s00d\OnlineSimApi\OnlineSimApi;
 $request = new OnlineSimApi('apikey', 'locale', 'dev_id');
 $api - $request->user()->{apiname}()->...
 ```
+### Params
+
+Name | Description
+| ----------------- | ------------ |
+apikey | your apikey from onlinesim.ru
+locale | locale ru or en
+dev_id | your dev_id, not require
 
 ## API
 
