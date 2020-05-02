@@ -10,6 +10,19 @@
 $data = (new OnlineSimApi(getenv('APIKEY')))->proxy()->method();
 ```
 
+# Example
+
+```php
+$request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$getter = $request->proxy();
+$res = $getter->get();
+var_dump($res);
+$res = $getter->state()->toArray();
+// or 
+$res = $getter->stateOne($res->tzid)->toArray();
+var_dump($res);
+```
+
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getproxy)] [[docs en](https://onlinesim.ru/docs/api/en#getproxy)]
 
 Get new proxy
