@@ -26,6 +26,12 @@ Get selected number for forward
 
 ***
 
+***
+
+## next
+
+select next message
+
 ## close
 
 closes the operation, after closing forwarding will be enabled
