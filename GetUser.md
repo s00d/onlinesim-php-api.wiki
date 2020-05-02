@@ -1,7 +1,6 @@
 # Methods
 
 ```php
-<?
 $data = (new OnlineSimApi(getenv('APIKEY')))->user()->method();
 ```
 
