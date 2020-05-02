@@ -15,8 +15,17 @@ Get country list
 
 Get numbers list
 
+| Params | Default | Description |
+|:-------------:|:-------------:| :-------------:|
+| $country | 7             | country code |
+
 ***
 
 ## messages
 
 Get messages
+
+| Params | Default | Description |
+|:-------------:|:-------------:| :-------------:|
+| $number | no             | phone number |
+| $page| 1             | page number |
