@@ -5,7 +5,7 @@
 # Methods
 $data = (new OnlineSimApi(getenv('APIKEY')))->forward()->method();
 
-## get [docs](https://onlinesim.ru/docs/api/ru#getcallnumberlist)
+## get [[docs](https://onlinesim.ru/docs/api/ru#getcallnumberlist)]
 
 Get new number for forward
 
