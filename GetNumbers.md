@@ -7,7 +7,7 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->numbers()->method();
+$data = (new OnlineSimApi(getenv('APIKEY')))->numbers()->{method}();
 ```
 
 # Example
