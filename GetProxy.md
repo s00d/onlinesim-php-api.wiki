@@ -27,7 +27,6 @@ Get new proxy
 
 Get proxy list
 
-
 | Params | Default | Description |
 |:-------------:|:-------------:| :-------------:|
 | $orderby   | no            | ASC or DESC |
