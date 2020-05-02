@@ -9,11 +9,11 @@ $data = (new OnlineSimApi(getenv('APIKEY')))->numbers()->method();
 
 Get new number for service
 
-| Params        | Default       | Description    |
-| ------------- |:-------------:| :-------------:|
-| $service      | no             | https://onlinesim.ru/docs/api/ru#getnum |
-| $country      | 7             | country |
-| $reject       | no            | exclusion list |
+| Params.  | Default | Description |
+|:--------:|:-------:| :----------:|
+| $service | no | https://onlinesim.ru/docs/api/ru#getnum |
+| $country | 7  | country |
+| $reject  | no | exclusion list |
 
 ***
 
