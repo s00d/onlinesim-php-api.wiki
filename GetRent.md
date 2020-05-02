@@ -7,8 +7,25 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->rent()->method();
+$data = (new OnlineSimApi(getenv('APIKEY')))->rent()->{method}();
 ```
+
+# Example
+
+```php
+$request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$getter = $request->rent();
+var_dump($getter->tariffs()->toArray());
+$res = $getter->get();
+var_dump($res);
+$res = $getter->state()->toArray();
+// or 
+$res = $getter->stateOne($res->tzid)->toArray();
+var_dump($res);
+...
+$res = $getter->close($res->tzid)->toArray();
+```
+
 
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getrentnum)] [[docs en](https://onlinesim.ru/docs/api/en#getrentnum)]
 
