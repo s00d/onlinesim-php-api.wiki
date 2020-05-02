@@ -26,11 +26,11 @@ Get selected number for forward
 
 ***
 
-***
-
 ## next
 
 select next message
+
+***
 
 ## close
 
