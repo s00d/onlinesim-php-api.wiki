@@ -1,18 +1,18 @@
 # Methods
 $data = (new OnlineSimApi(getenv('APIKEY')))->free()->method();
 
-## getList
+## countries
 
 Get country list
 
 ***
 
-## getPhoneList
+## numbers
 
 Get numbers list
 
 ***
 
-## getMessageList
+## messages
 
 Get messages
