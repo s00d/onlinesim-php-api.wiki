@@ -7,7 +7,7 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->forward()->method();
+$data = (new OnlineSimApi(getenv('APIKEY')))->forward()->{method}();
 ```
 
 # Example
