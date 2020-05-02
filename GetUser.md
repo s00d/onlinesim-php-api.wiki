@@ -2,7 +2,7 @@
 
 $data = (new OnlineSimApi(getenv('APIKEY')))->user()->method();
 
-## balance
+## balance  [[docs ru](https://onlinesim.ru/docs/api/ru#getbalance)] [[docs en](https://onlinesim.ru/docs/api/en#getbalance)]
 
 Get user balance and income
 
