@@ -7,7 +7,7 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->proxy()->method();
+$data = (new OnlineSimApi(getenv('APIKEY')))->proxy()->{method}();
 ```
 
 # Example
