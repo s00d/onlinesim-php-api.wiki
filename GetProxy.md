@@ -3,7 +3,10 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetProxy.png "Workflow Diagram")
 
 # Methods
+
+```php
 $data = (new OnlineSimApi(getenv('APIKEY')))->proxy()->method();
+```
 
 ## get [[docs ru](https://onlinesim.ru/docs/api/ru#getproxy)] [[docs en](https://onlinesim.ru/docs/api/en#getproxy)]
 
