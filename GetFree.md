@@ -7,7 +7,19 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->free()->method();
+$data = (new OnlineSimApi(getenv('APIKEY')))->free()->{method}();
+```
+
+# Example
+
+```php
+$request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$getter = $request->free();
+$country = $getter->countries();
+var_dump($country->toArray());
+$numbers = $getter->numbers($country->first()->country);
+var_dump($numbers->toArray());
+var_dump($getter->messages($numbers->first()->number)->toArray());
 ```
 
 ## countries [[docs ru](https://onlinesim.ru/docs/api/ru#getfreecountrylist)] [[docs en](https://onlinesim.ru/docs/api/en#getfreecountrylist)]
