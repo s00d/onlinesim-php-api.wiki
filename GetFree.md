@@ -3,7 +3,10 @@
 ![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetFree.png "Workflow Diagram")
 
 # Methods
+
+```php
 $data = (new OnlineSimApi(getenv('APIKEY')))->free()->method();
+```
 
 ## countries [[docs ru](https://onlinesim.ru/docs/api/ru#getfreecountrylist)] [[docs en](https://onlinesim.ru/docs/api/en#getfreecountrylist)]
 
