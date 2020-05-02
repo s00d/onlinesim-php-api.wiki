@@ -27,17 +27,30 @@ Get numbers list
 
 Get selected number
 
+| Params | Default | Description |
+|:-------------:|:-------------:| :-------------:|
+| $tzid   | no            | oreration tzid |
+
 ***
 
 ## extend
 
 Extend user number
 
+| Params | Default | Description |
+|:-------------:|:-------------:| :-------------:|
+| $tzid   | no            | operation tzid |
+| $days   | 1            | days count |
+
 ***
 
 ## portReload
 
 Reload selected port
+
+| Params | Default | Description |
+|:-------------:|:-------------:| :-------------:|
+| $tzid   | no            | operation tzid |
 
 ***
 
@@ -50,3 +63,7 @@ Rent tariffs
 ## close
 
 Close selected number
+
+| Params | Default | Description |
+|:-------------:|:-------------:| :-------------:|
+| $tzid   | no            | operation tzid |
