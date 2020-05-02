@@ -26,6 +26,12 @@ Get selected number for forward
 
 ***
 
+## close
+
+closes the operation, after closing forwarding will be enabled
+
+***
+
 ## setEnable
 
 Enable selected number for forward
