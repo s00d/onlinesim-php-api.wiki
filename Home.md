@@ -9,6 +9,8 @@ $request = new OnlineSimApi('apikey', 'locale', 'dev_id');
 $api - $request->user()->{apiname}()->...
 ```
 
+## API
+
 [GetUser API](https://github.com/s00d/onlinesim-api/wiki/GetUser) 
 
 [GetNumbers API](https://github.com/s00d/onlinesim-api/wiki/GetNumbers) 
