@@ -1,3 +1,7 @@
+# Diagram
+
+![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetNumber.png "Workflow Diagram")
+
 # Methods
 $data = (new OnlineSimApi(getenv('APIKEY')))->numbers()->method();
 
