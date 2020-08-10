@@ -1,8 +1,8 @@
-[[<< go back](https://github.com/s00d/onlinesim-api/wiki)]
+[[<< go back](https://github.com/s00d/onlinesim-php-api/wiki)]
 
 # Diagram
 
-![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-api/master/Diagrams/GetForward.png "Workflow Diagram")
+![Diagram](https://raw.githubusercontent.com/s00d/onlinesim-php-api/master/Diagrams/GetForward.png "Workflow Diagram")
 
 # Methods
 
