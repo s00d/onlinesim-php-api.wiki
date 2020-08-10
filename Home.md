@@ -2,6 +2,10 @@
 
 Welcome to the onlinesim-api wiki!
 
+## Where apikey?
+
+You need to create an account [HERE](https://onlinesim.ru/auth/register) and go to profile to get [APIKEY](https://onlinesim.ru/v2/pages/profile)
+
 ## Installation
 
 Require this package in your `composer.json` or install it by running:
