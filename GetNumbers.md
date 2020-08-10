@@ -1,4 +1,4 @@
-[[<< go back](https://github.com/s00d/onlinesim-api/wiki)]
+[[<< go back](https://github.com/s00d/onlinesim-php-api/wiki)]
 
 # Diagram
 
