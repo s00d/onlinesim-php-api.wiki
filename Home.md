@@ -29,12 +29,12 @@ dev_id | your dev_id, not require
 
 [GetUser API](https://github.com/s00d/onlinesim-php-api/wiki/GetUser) 
 
-[GetNumbers API](https://github.com/s00d/onlinesim-ph-api/wiki/GetNumbers) 
+[GetNumbers API](https://github.com/s00d/onlinesim-php-api/wiki/GetNumbers) 
 
-[GetRent API](https://github.com/s00d/onlinesim-ph-api/wiki/GetRent) 
+[GetRent API](https://github.com/s00d/onlinesim-php-api/wiki/GetRent) 
 
-[GetProxy API](https://github.com/s00d/onlinesim-ph-api/wiki/GetProxy) 
+[GetProxy API](https://github.com/s00d/onlinesim-php-api/wiki/GetProxy) 
 
-[GetForward API](https://github.com/s00d/onlinesim-ph-api/wiki/GetForward) 
+[GetForward API](https://github.com/s00d/onlinesim-php-api/wiki/GetForward) 
 
-[GetFree API](https://github.com/s00d/onlinesim-ph-api/wiki/GetFree) 
+[GetFree API](https://github.com/s00d/onlinesim-php-api/wiki/GetFree) 
