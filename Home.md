@@ -1,6 +1,6 @@
-# Documentation
+# Onlinesim PHP API
 
-Welcome to the onlinesim-api wiki!
+Wrapper for automatic reception of SMS-messages by onlinesim.ru
 
 ## Where apikey?
 
