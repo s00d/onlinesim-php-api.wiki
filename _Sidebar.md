@@ -2,6 +2,8 @@
 
 [General info](https://github.com/s00d/onlinesim-php-api/wiki) 
 
+[where to get the apikey?](https://github.com/s00d/onlinesim-php-api/wiki/APIKEY)
+
 [GetUser API](https://github.com/s00d/onlinesim-php-api/wiki/GetUser) 
 
 [GetNumbers API](https://github.com/s00d/onlinesim-php-api/wiki/GetNumbers) 
