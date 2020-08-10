@@ -1,18 +1,18 @@
 ## MENU
 
-[General info](https://github.com/s00d/onlinesim-api/wiki) 
+[General info](https://github.com/s00d/onlinesim-php-api/wiki) 
 
-[GetUser API](https://github.com/s00d/onlinesim-api/wiki/GetUser) 
+[GetUser API](https://github.com/s00d/onlinesim-php-api/wiki/GetUser) 
 
-[GetNumbers API](https://github.com/s00d/onlinesim-api/wiki/GetNumbers) 
+[GetNumbers API](https://github.com/s00d/onlinesim-php-api/wiki/GetNumbers) 
 
-[GetRent API](https://github.com/s00d/onlinesim-api/wiki/GetRent) 
+[GetRent API](https://github.com/s00d/onlinesim-php-api/wiki/GetRent) 
 
-[GetProxy API](https://github.com/s00d/onlinesim-api/wiki/GetProxy) 
+[GetProxy API](https://github.com/s00d/onlinesim-php-api/wiki/GetProxy) 
 
-[GetForward API](https://github.com/s00d/onlinesim-api/wiki/GetForward) 
+[GetForward API](https://github.com/s00d/onlinesim-php-api/wiki/GetForward) 
 
-[GetFree API](https://github.com/s00d/onlinesim-api/wiki/GetFree) 
+[GetFree API](https://github.com/s00d/onlinesim-php-api/wiki/GetFree) 
 
 ## HELP
 
