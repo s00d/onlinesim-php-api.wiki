@@ -39,6 +39,4 @@ dev_id | your dev_id, not require
 
 [GetProxy API](https://github.com/s00d/onlinesim-php-api/wiki/GetProxy) 
 
-[GetForward API](https://github.com/s00d/onlinesim-php-api/wiki/GetForward) 
-
 [GetFree API](https://github.com/s00d/onlinesim-php-api/wiki/GetFree) 
