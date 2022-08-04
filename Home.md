@@ -19,16 +19,7 @@ composer require s00d/onlinesim-api
 use s00d\OnlineSimApi\OnlineSimApi;
 ...
 $request = new OnlineSimApi('apikey', 'locale', 'dev_id');
-$api - $request->{apiname}()->...
-```
-
-## IO
-
-```php
-use s00d\OnlineSimApi\OnlineSimApi;
-...
-$request = new OnlineSimApi('apikey', 'locale', 'dev_id');
-$request->setIo();
+$request->init();
 $api - $request->{apiname}()->...
 ```
 
