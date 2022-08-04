@@ -7,13 +7,14 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->proxy()->{method}();
+$data = (new OnlineSimApi(getenv('APIKEY')))->init()->proxy()->{method}();
 ```
 
 # Example
 
 ```php
 $request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$request->init();
 $getter = $request->proxy();
 $res = $getter->get();
 var_dump($res);
