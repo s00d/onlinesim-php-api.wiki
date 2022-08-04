@@ -3,13 +3,14 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->user()->{method}();
+$data = (new OnlineSimApi(getenv('APIKEY')))->user()->init()->{method}();
 ```
 
 # Example
 
 ```php
 $request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$request->init();
 var_dump($request->user()->balance()->toArray());
 ```
 
