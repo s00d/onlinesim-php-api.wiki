@@ -21,6 +21,18 @@ use s00d\OnlineSimApi\OnlineSimApi;
 $request = new OnlineSimApi('apikey', 'locale', 'dev_id');
 $api - $request->{apiname}()->...
 ```
+
+## IO
+
+```php
+use s00d\OnlineSimApi\OnlineSimApi;
+...
+$request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$request->setIo();
+$api - $request->{apiname}()->...
+```
+
+
 ### Params
 
 Name | Description
