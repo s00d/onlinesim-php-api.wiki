@@ -3,7 +3,7 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->user()->init()->{method}();
+$data = (new OnlineSimApi(getenv('APIKEY')))->init()->user()->{method}();
 ```
 
 # Example
