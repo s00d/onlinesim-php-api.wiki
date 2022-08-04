@@ -7,13 +7,14 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->free()->{method}();
+$data = (new OnlineSimApi(getenv('APIKEY')))->init()->free()->{method}();
 ```
 
 # Example
 
 ```php
 $request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$request->init();
 $getter = $request->free();
 $country = $getter->countries();
 var_dump($country->toArray());
