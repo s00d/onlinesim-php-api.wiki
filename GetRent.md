@@ -7,13 +7,14 @@
 # Methods
 
 ```php
-$data = (new OnlineSimApi(getenv('APIKEY')))->rent()->{method}();
+$data = (new OnlineSimApi(getenv('APIKEY')))->init()->rent()->{method}();
 ```
 
 # Example
 
 ```php
 $request = new OnlineSimApi('apikey', 'locale', 'dev_id');
+$request->init();
 $getter = $request->rent();
 var_dump($getter->tariffs()->toArray());
 $res = $getter->get();
